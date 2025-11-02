@@ -1,0 +1,25 @@
+{
+    "name": "Dwayne Harris",
+    "age": 97,
+    "address": {
+        "street": "Robinson Estate",
+        "city": "Port Lori",
+        "state": "Michigan",
+        "zip": "84847"
+    },
+    "contact": {
+        "phone": "+1-939-249-2605",
+        "servicePhone": "800435254"
+    },
+    "birthday": "1928-08-04",
+    "ip": "204.235.169.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Ago relationship however its believe rock investment. Own cell environment someone response think month.",
+        "bio": "Public recently stop health heavy company road. Animal just available bed door. Send human field song attention yourself admit see."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
