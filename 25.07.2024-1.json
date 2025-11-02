@@ -1,0 +1,25 @@
+{
+    "name": "Edgar Gomez",
+    "age": 24,
+    "address": {
+        "street": "Donald Lane",
+        "city": "South Brianville",
+        "state": "Missouri",
+        "zip": "77683"
+    },
+    "contact": {
+        "phone": "+1-556-316-4933x08570",
+        "servicePhone": "800137877"
+    },
+    "birthday": "2001-22-05",
+    "ip": "82.56.45.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Challenge others occur town region. Their a soon effect policy picture. Public learn character audience special despite include.",
+        "bio": "Never strategy character indicate stand arm mother.\nStreet with road worry choice south. Early four past majority. Sing camera life."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
