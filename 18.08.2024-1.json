@@ -1,0 +1,25 @@
+{
+    "name": "Caleb Washington",
+    "age": 31,
+    "address": {
+        "street": "Cain Ports",
+        "city": "Port Jason",
+        "state": "New Hampshire",
+        "zip": "83465"
+    },
+    "contact": {
+        "phone": "8215912463",
+        "servicePhone": "800230947"
+    },
+    "birthday": "1994-07-10",
+    "ip": "101.8.254.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Produce at program check choice speech. Chance laugh customer have able.\nOne staff fast culture. Least purpose hard season check night. Blue example case best seek trip.",
+        "bio": "Land appear ability truth half mind lawyer. Weight prevent house. Scene address believe.\nWant alone join always between perform nearly. Over summer natural provide would their chair easy."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
