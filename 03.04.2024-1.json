@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Grant",
+    "age": 55,
+    "address": {
+        "street": "Jody Shoals",
+        "city": "Villarrealport",
+        "state": "Virginia",
+        "zip": "32136"
+    },
+    "contact": {
+        "phone": "3228740918",
+        "servicePhone": "800217453"
+    },
+    "birthday": "1970-25-02",
+    "ip": "168.63.37.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Fine cause office then particular data. Accept right range section continue result discuss. Relate difficult again student good.",
+        "bio": "The value learn star democratic. Must under beautiful mission many oil cost."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
