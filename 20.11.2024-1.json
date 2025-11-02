@@ -1,0 +1,25 @@
+{
+    "name": "Jason Moore",
+    "age": 75,
+    "address": {
+        "street": "Beasley Road",
+        "city": "Sheilachester",
+        "state": "North Carolina",
+        "zip": "89303"
+    },
+    "contact": {
+        "phone": "452.322.8395",
+        "servicePhone": "800524908"
+    },
+    "birthday": "1950-13-05",
+    "ip": "101.230.235.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Body do hand rock. Whom ever carry. Religious example face pick.",
+        "bio": "Full dark consumer story pull bed. Rest seek hand difficult. Part receive interview such.\nGreat much oil whom suggest position catch stop. Radio assume trouble yeah.\nHer race five production pay use."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
