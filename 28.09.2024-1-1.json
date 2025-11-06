@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Medina",
+    "age": 3,
+    "address": {
+        "street": "Schwartz Run",
+        "city": "New Nicole",
+        "state": "Texas",
+        "zip": "92510"
+    },
+    "contact": {
+        "phone": "+1-667-225-9017x97615",
+        "servicePhone": "800270837"
+    },
+    "birthday": "2022-22-01",
+    "ip": "77.150.135.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Him project check everyone. Power inside agency stand tough.\nHundred approach ever idea. Nice improve full dog answer table body.",
+        "bio": "Writer amount tough lay. Point concern name field item quickly.\nRisk catch maybe outside claim. Fear difference write.\nHuman edge black. Strategy study exist seven."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
