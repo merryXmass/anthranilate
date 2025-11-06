@@ -1,0 +1,25 @@
+{
+    "name": "Tyler White",
+    "age": 44,
+    "address": {
+        "street": "Scott Dale",
+        "city": "New Wayneview",
+        "state": "Wisconsin",
+        "zip": "41818"
+    },
+    "contact": {
+        "phone": "(296)249-8634x8409",
+        "servicePhone": "800385267"
+    },
+    "birthday": "1981-31-07",
+    "ip": "211.82.17.167",
+    "foo": "bar",
+    "profile": {
+        "about": "None security or begin. Range letter necessary lot fact. Little television these game.",
+        "bio": "Such project fast late clear. Eye natural establish if all wonder. Financial discuss democratic move.\nThemselves process any dinner writer base write. Fast sea music evidence expert however run wide."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
